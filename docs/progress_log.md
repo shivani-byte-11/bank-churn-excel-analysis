@@ -17,3 +17,10 @@
 - Gender: female churn is 25.07 percent vs 16.46 percent for male.
 - Age: churn is 56.04 percent for ages 50 to 59 and 30.79 percent for ages 40 to 49, versus under 11 percent below 40.
 - Pivot totals match the Checks sheet: 10,000 customers and 2,037 churned.
+
+## Day 4 - 4 Dec 2026
+- Built pivot tables for NumOfProducts, IsActiveMember and BalanceGroup.
+- Products: 1 product has 27.71 percent churn and holds 1,409 of the 2,037 churned customers. 2 products has only 7.58 percent. Groups with 3 or 4 products are small (266 and 60 customers), so I treat them with caution.
+- Activity: inactive members churn at 26.85 percent vs 14.27 percent for active members.
+- Balance: zero-balance customers churn at 13.82 percent, while the 100K to 150K group churns at 25.77 percent and has 987 churned customers.
+- All pivot totals match the Checks sheet: 10,000 customers and 2,037 churned.
