@@ -30,3 +30,7 @@
 - Added five charts: churn by country, age group, number of products, member status and balance group.
 - Used VLOOKUP to show balance groups in a logical order instead of the pivot's alphabetical order.
 - Fixed two label typos in the Checks sheet.
+
+## Day 6 - 4 Dec 2026
+- Recoloured the dashboard charts: grey for normal bars and red only for the key finding in each chart.
+- Added README with findings, ideas to test and limits of the data.
