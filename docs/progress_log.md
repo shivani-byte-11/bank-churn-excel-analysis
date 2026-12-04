@@ -24,3 +24,9 @@
 - Activity: inactive members churn at 26.85 percent vs 14.27 percent for active members.
 - Balance: zero-balance customers churn at 13.82 percent, while the 100K to 150K group churns at 25.77 percent and has 987 churned customers.
 - All pivot totals match the Checks sheet: 10,000 customers and 2,037 churned.
+
+## Day 5 - 4 Dec 2026
+- Built a Dashboard tab with three KPI cards: 10,000 customers, 2,037 churned, 20.37 percent churn rate.
+- Added five charts: churn by country, age group, number of products, member status and balance group.
+- Used VLOOKUP to show balance groups in a logical order instead of the pivot's alphabetical order.
+- Fixed two label typos in the Checks sheet.
