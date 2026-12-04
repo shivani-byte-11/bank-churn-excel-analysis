@@ -10,3 +10,10 @@
 - Added helper columns to Clean data: AgeGroup, BalanceGroup, CreditBand and Status.
 - Added checks that all four new columns are filled for 10,000 rows.
 - Fixed an off-by-one fill error in CreditBand by checking formulas against the credit scores.
+
+## Day 3 - 4 Dec 2026
+- Built pivot tables for Geography, Gender and AgeGroup with customers, churned count and churn rate.
+- Country: Germany churn is 32.44 percent vs 16.15 percent in France and 16.67 percent in Spain.
+- Gender: female churn is 25.07 percent vs 16.46 percent for male.
+- Age: churn is 56.04 percent for ages 50 to 59 and 30.79 percent for ages 40 to 49, versus under 11 percent below 40.
+- Pivot totals match the Checks sheet: 10,000 customers and 2,037 churned.
